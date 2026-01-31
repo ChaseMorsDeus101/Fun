@@ -12,3 +12,6 @@ Pg txt
 3. FunFunFun
 
 [Fun](https://github.com/ChaseMorsDeus101/Fun)
+
+
+# Sarthak thinks like a branch
